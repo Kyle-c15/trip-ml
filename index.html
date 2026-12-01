@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="槟城与吉隆坡四天旅行手册：每日路线、60 家餐厅咖啡厅与商场、Google 地图评分和评价数。" />
+    <meta name="theme-color" content="#123f44" />
+    <title>槟城 × 吉隆坡｜4 天旅行手册</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./assets/lucide.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span></span>
+        <span>槟城 · 吉隆坡</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#route">四天路线</a>
+        <a href="#places">地点清单</a>
+        <a href="#notes">行前提示</a>
+        <button class="saved-nav" type="button" data-saved-shortcut aria-label="查看收藏地点">
+          <i data-lucide="bookmark" aria-hidden="true"></i>
+          <span>收藏</span>
+          <span class="saved-count" data-saved-count>0</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-wash" aria-hidden="true"></div>
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <p class="hero-location">MALAYSIA / PENANG + KUALA LUMPUR</p>
+            <h1 id="hero-title">槟城与吉隆坡<br />4 天旅行手册</h1>
+            <p class="hero-lede">从乔治市的早茶和街巷出发，沿着升旗山走到吉隆坡的双子塔。每天一条清楚的路线，吃喝与购物随时可替换。</p>
+            <a class="hero-cta" href="#route"><span>查看四天路线</span><i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-meta" aria-label="攻略概况">
+            <span><strong>4</strong> 天</span>
+            <span><strong>2</strong> 座城市</span>
+            <span><strong>60</strong> 个地点</span>
+            <span>Google 评分与评价数</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="route-section" id="route" aria-labelledby="route-title">
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="section-label">旅程安排</p>
+              <h2 id="route-title">四天，两座城市</h2>
+            </div>
+            <p class="section-intro">按槟城进、吉隆坡出编排。航班日期尚未确定，因此第一天和最后一天保持弹性。</p>
+          </div>
+          <div class="day-tabs" role="tablist" aria-label="选择旅行日" data-day-tabs></div>
+          <article class="day-detail" role="tabpanel" data-day-detail tabindex="0"></article>
+        </div>
+      </section>
+
+      <section class="transfer-band" aria-label="两城转场建议">
+        <div class="transfer-image" role="img" aria-label="吉隆坡双子塔"></div>
+        <div class="shell transfer-inner">
+          <div>
+            <p class="section-label">第 3 天转场</p>
+            <h2>上午飞往吉隆坡，下午开始逛城</h2>
+          </div>
+          <p>把槟城到吉隆坡的航班放在上午。若抵达 KLIA，可搭 KLIA Ekspres 前往 KL Sentral；航班与交通时刻以实际出行日为准。</p>
+        </div>
+      </section>
+
+      <section class="places-section" id="places" aria-labelledby="places-title">
+        <div class="shell">
+          <div class="section-head places-head">
+            <div>
+              <p class="section-label">可替换的好去处</p>
+              <h2 id="places-title">60 个地点，自由挑选</h2>
+            </div>
+            <p class="section-intro">每类各 20 家。评分和评价数是整理时的公开页面快照，点开地图可查看最新留言与营业时间。</p>
+          </div>
+
+          <div class="finder" aria-label="筛选地点">
+            <div class="finder-top">
+              <div class="search-wrap">
+                <i data-lucide="search" aria-hidden="true"></i>
+                <label class="sr-only" for="place-search">搜索地点或区域</label>
+                <input id="place-search" type="search" placeholder="搜索地点、菜系或区域" autocomplete="off" data-search />
+              </div>
+              <div class="sort-wrap">
+                <i data-lucide="list-filter" aria-hidden="true"></i>
+                <label class="sr-only" for="place-sort">排序方式</label>
+                <select id="place-sort" data-sort>
+                  <option value="recommended">推荐顺序</option>
+                  <option value="rating">评分优先</option>
+                  <option value="reviews">评价数优先</option>
+                </select>
+              </div>
+            </div>
+            <div class="filter-line">
+              <span class="filter-label">城市</span>
+              <div class="segments" role="group" aria-label="城市筛选" data-city-filters>
+                <button type="button" data-city="all" aria-pressed="true">全部</button>
+                <button type="button" data-city="penang" aria-pressed="false">槟城</button>
+                <button type="button" data-city="kl" aria-pressed="false">吉隆坡</button>
+              </div>
+            </div>
+            <div class="filter-line">
+              <span class="filter-label">类别</span>
+              <div class="segments" role="group" aria-label="类别筛选" data-category-filters>
+                <button type="button" data-category="all" aria-pressed="true">全部</button>
+                <button type="button" data-category="restaurant" aria-pressed="false">餐厅</button>
+                <button type="button" data-category="cafe" aria-pressed="false">咖啡厅</button>
+                <button type="button" data-category="mall" aria-pressed="false">商场</button>
+              </div>
+              <button type="button" class="saved-filter" data-saved-filter aria-pressed="false">
+                <i data-lucide="bookmark" aria-hidden="true"></i><span>只看收藏</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="result-bar">
+            <p aria-live="polite" data-result-count>显示 60 个地点</p>
+            <p>Google 评价 · 2026 年 12 月整理</p>
+          </div>
+          <div class="place-list" data-place-list></div>
+          <div class="empty-state" data-empty hidden>
+            <i data-lucide="map-pin-off" aria-hidden="true"></i>
+            <h3>没有符合条件的地点</h3>
+            <p>试试其他关键词，或清除筛选条件。</p>
+            <button type="button" data-reset-filters>清除筛选</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes-section" id="notes" aria-labelledby="notes-title">
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="section-label">出发之前</p>
+              <h2 id="notes-title">把时间留给路上</h2>
+            </div>
+          </div>
+          <div class="notes-grid">
+            <div class="note-item">
+              <i data-lucide="bed-double" aria-hidden="true"></i>
+              <h3>住宿区域</h3>
+              <p>槟城住乔治市老城区，步行逛街和找吃的更方便；吉隆坡住 KLCC 或 Bukit Bintang，适合接上商圈与轨道交通。</p>
+            </div>
+            <div class="note-item">
+              <i data-lucide="plane" aria-hidden="true"></i>
+              <h3>跨城与机场</h3>
+              <p>第 3 天尽量订上午航班。确认机场是 KLIA 还是梳邦，再安排进城路线；返程预留机场交通与值机时间。</p>
+            </div>
+            <div class="note-item">
+              <i data-lucide="clock-3" aria-hidden="true"></i>
+              <h3>营业信息</h3>
+              <p>热门餐厅先查当天营业时间并预约。Google 评分与评论量会变化，地点卡片可直接打开地图查看最新评论。</p>
+            </div>
+          </div>
+          <div class="source-note">
+            <p>资料说明：地点评分和评价数由公开展示 Google Maps 数据的目录整理，属于快照，不是实时接口。行程中的票价、交通时刻和开放时间请以官方当天公告为准。</p>
+            <div class="source-links">
+              <a href="https://dotryvisit.com/george-town/try" target="_blank" rel="noopener noreferrer">槟城餐厅来源</a>
+              <a href="https://worldcafemap.com/en/malaysia/george-town" target="_blank" rel="noopener noreferrer">槟城咖啡来源</a>
+              <a href="https://dotryvisit.com/kuala-lumpur/try" target="_blank" rel="noopener noreferrer">吉隆坡餐饮来源</a>
+              <a href="https://dotryvisit.com/kuala-lumpur/visit/malls" target="_blank" rel="noopener noreferrer">吉隆坡商场来源</a>
+              <a href="https://www.top-rated.online/cities/George%2BTown/place/p/3539149/Queensbay%2BMall" target="_blank" rel="noopener noreferrer">槟城商场评分样例</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>槟城 × 吉隆坡 · 四天旅行手册</span>
+        <div>
+          <a href="./THIRD_PARTY_NOTICES.md">图片与图标署名</a>
+          <a href="#top">返回顶部 ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
